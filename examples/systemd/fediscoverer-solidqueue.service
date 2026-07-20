@@ -11,7 +11,7 @@ WorkingDirectory=/home/fediscoverer/fediscoverer
 Environment="RAILS_ENV=production"
 ; Improve memory usage with jemalloc, optional
 ; Environment="LD_PRELOAD=libjemalloc.so"
-Environment="DOMAIN=<your domain>"
+Environment="DOMAIN=<example.net>"
 Environment="SECRET_KEY_BASE=<your secret key base>"
 ; Environment="JOB_CONCURRENCY=<number of CPUs>"
 ExecStart=bin/jobs
