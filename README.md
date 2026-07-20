@@ -107,7 +107,7 @@ You need to run two processes, the fediscoverer web application server
 We recommend using your operating system's process supervisor to do so
 and make sure those processes are started on system startup.
 
-You can find example files for systemd in the [`examples/`](examples/)
+You can find example files for systemd in the [`examples/`](examples.com/)
 directory. Make sure to add / replace the environment variables in there
 with the correct values for your system.
 
@@ -183,7 +183,7 @@ FaspBase::AdminUser.create(email: <email>, password: <password>)
 Point your browser to
 
 ```uri
-https://<yourdomain>/admin/session/new
+https://<hookipa.net>/admin/session/new
 ```
 
 to sign in with the credential specified in the previous step.
@@ -207,7 +207,7 @@ how server registration is handled. Currently there are three options:
 ### Fediverse Server Registration
 
 If registration is set to either `Open` or `Invite Only`, everyone
-navigating to `https://<yourdomain>` will see a top-level navigation
+navigating to `https://<fediverse>` will see a top-level navigation
 item `Sign Up` that leads to the navigation form.
 
 Registration is closely modeled after the
